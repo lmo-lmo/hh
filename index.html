@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>مسبحة إلكترونية</title>
+
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            font-family: sans-serif;
+        }
+        button {
+            padding: 12px 20px;
+            margin: 10px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>مسبحة إلكترونية</h1>
+
+    <p id="count" style="font-size:40px;">0</p>
+
+    <button id="subhanBtn">سبحان الله</button>
+    <button id="resetBtn">تصفير</button>
+
+    <script>
+        let count = 0;
+
+        const countEl = document.getElementById("count");
+        const subhanBtn = document.getElementById("subhanBtn");
+        const resetBtn = document.getElementById("resetBtn");
+
+        subhanBtn.addEventListener("click", () => {
+            count++;
+            countEl.textContent = count;
+        });
+
+        resetBtn.addEventListener("click", () => {
+            count = 0;
+            countEl.textContent = count;
+        });
+    </script>
+
+</body>
+</html>
